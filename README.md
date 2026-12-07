@@ -93,7 +93,7 @@ dig +short TXT _dmarc.examplehq.com
 dig +short MX examplehq.com
 ```
 
-These inspect DNS; they do not verify a particular message's DKIM signature or execute a complete recursive SPF evaluation. Save a successful test message as a baseline and retest after changing domains, mailbox providers, gateways, or sending-tool connections.
+These inspect DNS; they do not verify a particular message's DKIM signature or execute a complete recursive SPF evaluation. Save a successful test message as a baseline and retest after changing domains, mailbox providers, gateways, or sending-tool connections. If you prefer a browser-based lookup alongside `dig`, free no-login tools such as [BuyerNova Domain Health Checker](https://buyernova.com/tools/domain-health-checker) inspect MX, SPF, DKIM, and DMARC records and generate baseline SPF/DMARC DNS records.
 
 ##### SPF
 
